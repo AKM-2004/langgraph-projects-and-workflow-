@@ -1,0 +1,5 @@
+Here we studied about the agents and tools and some what things about RAG
+
+1 Rag_Lcel -> here we studied and  implimented all the things that we learnt so far 
+2 Simple_agent -> here we will learn about the agents and tools and from scratch
+
